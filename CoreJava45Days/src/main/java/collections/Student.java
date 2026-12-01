@@ -4,7 +4,7 @@ public class Student {
  
 	private int s_id;
 	private String s_name;
-	private double s_marks;
+	private int  s_marks;
 	public int getS_id() {
 		return s_id;
 	}
@@ -17,13 +17,15 @@ public class Student {
 	public void setS_name(String s_name) {
 		this.s_name = s_name;
 	}
-	public double getS_marks() {
+	
+	public int getS_marks() {
 		return s_marks;
 	}
-	public void setS_marks(double s_marks) {
+	public void setS_marks(int s_marks) {
 		this.s_marks = s_marks;
 	}
-	public Student(int s_id, String s_name, double s_marks) {
+	
+	public Student(int s_id, String s_name, int s_marks) {
 		super();
 		this.s_id = s_id;
 		this.s_name = s_name;
